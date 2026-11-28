@@ -1,7 +1,7 @@
 # Plano de Estudos — Application Security (AppSec)
 
-[![Gitleaks](https://github.com)](https://github.com)
-[![Update Study Progress](https://github.com)](https://github.com)
+[![Gitleaks](https://github.com/emersonleite/appsec-alura/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/emersonleite/appsec-alura/actions/workflows/gitleaks.yml)
+[![Update Study Progress](https://github.com/emersonleite/appsec-alura/actions/workflows/update-progress.yml/badge.svg)](https://github.com/emersonleite/appsec-alura/actions/workflows/update-progress.yml)
 
 <!-- PROGRESS_START -->
 
