@@ -16,7 +16,8 @@
 <!-- PROGRESS_END -->
 
 - **Início:** 28/11/2026
-- **Término estimado:** 05/03/2027 (14 semanas / 98 dias)
+- **Término originalmente planejado:** 05/03/2027
+- **Término estimado atualizado:** 05/03/2027
 - **Ritmo:** Moderado (7 dias/semana • Velocidade 1.0x • Margem de +40% para prática e resumos)
 - **Carga horária:** 5.676 min de vídeo (94h 36m) • ~132h 30m estimadas no total
 
@@ -139,7 +140,7 @@ appsec-study-plan/
 
 ## Checklist de Progresso
 
-Marque cada aula concluída trocando `[ ]` por `[x]`. O resumo no início do README é atualizado automaticamente quando você envia essa alteração para `main`; para atualizar localmente, execute `python .github/scripts/update_progress.py`.
+Marque cada aula concluída trocando `[ ]` por `[x]`. O resumo de progresso e a data estimada para término são atualizados automaticamente quando você envia essa alteração para `main`. A previsão considera o ritmo médio de conclusão desde a data de início; as datas do cronograma diário permanecem como planejadas. Para atualizar localmente, execute `python .github/scripts/update_progress.py`.
 
 ### BASE
 
