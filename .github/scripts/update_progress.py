@@ -34,7 +34,7 @@ def main():
             continue
         end = len(checklist_text)
         if idx + 1 < len(SECTIONS):
-            next_header = SECTIONS[idx + 1]
+            next_header = SECTIONS[idx + 1][1]
             next_pos = checklist_text.find(next_header, start)
             if next_pos != -1:
                 end = next_pos
