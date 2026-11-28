@@ -2,6 +2,7 @@
 
 [![Gitleaks](https://github.com/emersonleite/appsec-alura/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/emersonleite/appsec-alura/actions/workflows/gitleaks.yml)
 [![Update Study Progress](https://github.com/emersonleite/appsec-alura/actions/workflows/update-progress.yml/badge.svg)](https://github.com/emersonleite/appsec-alura/actions/workflows/update-progress.yml)
+[![Progresso do plano](https://img.shields.io/badge/Progresso-1.7%25-blue)](#acompanhamento-de-progresso)
 
 <!-- PROGRESS_START -->
 ### Acompanhamento de Progresso

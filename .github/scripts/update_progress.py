@@ -111,6 +111,10 @@ def main():
     estimated_end = estimate_end_date(
         content, total_completed_minutes, total_minutes
     )
+    progress_badge = (
+        "[![Progresso do plano](https://img.shields.io/badge/"
+        f"Progresso-{total_pct:.1f}%25-blue)](#acompanhamento-de-progresso)"
+    )
 
     table_lines = [
         "| Fase | Progresso | Aulas concluídas | Minutos concluídos | % |",
@@ -130,6 +134,15 @@ def main():
         + "\n".join(table_lines)
         + "\n<!-- PROGRESS_END -->"
     )
+
+    content, badge_replacements = re.subn(
+        r"(?m)^\[!\[Progresso do plano\]\(https://img\.shields\.io/"
+        r"badge/Progresso-[^\r\n)]+\)\]\(#acompanhamento-de-progresso\)$",
+        progress_badge,
+        content,
+    )
+    if badge_replacements != 1:
+        raise ValueError("Badge 'Progresso do plano' não encontrado no README.md")
 
     content, estimate_replacements = re.subn(
         r"(?m)^(- \*\*Término estimado atualizado:\*\* )\d{2}/\d{2}/\d{4}$",
