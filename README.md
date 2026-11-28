@@ -1,5 +1,15 @@
 # Plano de Estudos — Application Security (AppSec)
 
+<!-- PROGRESS_BAR_START -->
+## 📊 Progresso Geral
+
+**Concluído:** `0/0` aulas — `[░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0.0%`
+
+| Fase | Progresso | Concluídas |
+| :--- | :--- | :---: |
+<!-- PROGRESS_BAR_END -->
+
+
 - **Início:** 28/11/2026
 - **Término estimado:** 05/03/2027 (14 semanas / 98 dias)
 - **Ritmo:** Moderado (7 dias/semana • Velocidade 1.0x • Margem de +40% para prática e resumos)
