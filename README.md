@@ -4,17 +4,15 @@
 [![Update Study Progress](https://github.com/emersonleite/appsec-alura/actions/workflows/update-progress.yml/badge.svg)](https://github.com/emersonleite/appsec-alura/actions/workflows/update-progress.yml)
 
 <!-- PROGRESS_START -->
-
 ### Acompanhamento de Progresso
 
-| Fase      | Progresso              | Concluídas |    %     |
-| :-------- | :--------------------- | :--------: | :------: |
-| **Geral** | `░░░░░░░░░░░░░░░░░░░░` | **0/142**  | **0.0%** |
-| Base      | `░░░░░░░░░░░░░░░░░░░░` |    0/26    |   0.0%   |
-| Nível 1   | `░░░░░░░░░░░░░░░░░░░░` |    0/49    |   0.0%   |
-| Nível 2   | `░░░░░░░░░░░░░░░░░░░░` |    0/27    |   0.0%   |
-| Nível 3   | `░░░░░░░░░░░░░░░░░░░░` |    0/40    |   0.0%   |
-
+| Fase | Progresso | Concluídas | % |
+| :--- | :--- | :---: | :---: |
+| **Geral** | `░░░░░░░░░░░░░░░░░░░░` | **1/142** | **0.7%** |
+| Base | `█░░░░░░░░░░░░░░░░░░░` | 1/26 | 3.8% |
+| Nível 1 | `░░░░░░░░░░░░░░░░░░░░` | 0/49 | 0.0% |
+| Nível 2 | `░░░░░░░░░░░░░░░░░░░░` | 0/27 | 0.0% |
+| Nível 3 | `░░░░░░░░░░░░░░░░░░░░` | 0/40 | 0.0% |
 <!-- PROGRESS_END -->
 
 - **Início:** 28/11/2026
