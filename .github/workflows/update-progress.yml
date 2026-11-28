@@ -1,10 +1,8 @@
-name: Atualizar Progresso dos Estudos
+name: Update Study Progress
 
 on:
   push:
-    branches:
-      - main
-      - master
+    branches: [main, master]
     paths:
       - 'README.md'
   workflow_dispatch:
@@ -16,20 +14,21 @@ jobs:
   update-progress:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout do repositório
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Configurar Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Calcular e atualizar barra de progresso
-        run: python3 .github/scripts/update_progress.py
+      - name: Run progress script
+        run: python .github/scripts/update_progress.py
 
-      - name: Commit e Push das alterações
+      - name: Commit and push if changed
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.email "github-actions[bot]@://github.com"
           git config --local user.name "github-actions[bot]"
           git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "docs: atualiza barra de progresso dos estudos" && git push)
+          git diff --staged --quiet || git commit -m "docs: atualiza badges e progresso de estudos"
+          git push

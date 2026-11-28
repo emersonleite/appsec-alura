@@ -3,96 +3,115 @@ from pathlib import Path
 
 README_PATH = Path("README.md")
 
-START_MARKER = "<!-- PROGRESS_BAR_START -->"
-END_MARKER = "<!-- PROGRESS_BAR_END -->"
+SECTIONS = [
+    ("Base", "### BASE"),
+    ("Nível 1", "### NÍVEL 1"),
+    ("Nível 2", "### NÍVEL 2"),
+    ("Nível 3", "### NÍVEL 3"),
+]
 
+def get_color(pct: float) -> str:
+    if pct == 0:
+        return "lightgrey"
+    if pct < 25:
+        return "red"
+    if pct < 50:
+        return "orange"
+    if pct < 75:
+        return "yellow"
+    if pct < 100:
+        return "yellowgreen"
+    return "brightgreen"
 
-def render_progress_bar(percentage: float, width: int = 25) -> str:
-    filled = int(round(width * percentage / 100))
-    empty = width - filled
-    return f"[{'█' * filled}{'░' * empty}] {percentage:.1f}%"
+def make_bar(pct: float, length: int = 20) -> str:
+    filled = round((pct / 100) * length)
+    return "█" * filled + "░" * (length - filled)
 
+def encode_label(text: str) -> str:
+    return text.replace(" ", "_").replace("-", "--")
 
-def calculate_progress(content: str) -> tuple[int, int, dict[str, tuple[int, int]]]:
-    lines = content.splitlines()
-    total_tasks = 0
-    completed_tasks = 0
-    sections: dict[str, list[int]] = {}
-    current_section = "Geral"
-
-    for line in lines:
-        section_match = re.match(r"^###\s+(.+)", line.strip())
-        if section_match:
-            current_section = section_match.group(1).strip()
-
-        task_match = re.match(r"^\s*-\s*\[([ xX])\]\s+", line)
-        if task_match:
-            is_done = task_match.group(1).lower() == "x"
-            total_tasks += 1
-            if is_done:
-                completed_tasks += 1
-
-            if current_section not in sections:
-                sections[current_section] = [0, 0]
-            sections[current_section][1] += 1
-            if is_done:
-                sections[current_section][0] += 1
-
-    parsed_sections = {k: (v[0], v[1]) for k, v in sections.items()}
-    return completed_tasks, total_tasks, parsed_sections
-
-
-def build_progress_block(completed: int, total: int, sections: dict[str, tuple[int, int]]) -> str:
-    pct = (completed / total * 100) if total > 0 else 0.0
-    overall_bar = render_progress_bar(pct, width=30)
-
-    lines = [
-        START_MARKER,
-        "## 📊 Progresso Geral",
-        "",
-        f"**Concluído:** `{completed}/{total}` aulas — `{overall_bar}`",
-        "",
-        "| Fase | Progresso | Concluídas |",
-        "| :--- | :--- | :---: |",
-    ]
-
-    for section_name, (sec_done, sec_total) in sections.items():
-        sec_pct = (sec_done / sec_total * 100) if sec_total > 0 else 0.0
-        sec_bar = render_progress_bar(sec_pct, width=18)
-        lines.append(f"| {section_name} | `{sec_bar}` | {sec_done}/{sec_total} |")
-
-    lines.append(END_MARKER)
-    return "\n".join(lines)
-
-
-def main() -> None:
-    if not README_PATH.exists():
-        raise FileNotFoundError("README.md não encontrado na raiz do repositório.")
-
+def main():
     content = README_PATH.read_text(encoding="utf-8")
-    completed, total, sections = calculate_progress(content)
-    progress_block = build_progress_block(completed, total, sections)
 
-    pattern = re.compile(
-        f"{re.escape(START_MARKER)}.*?{re.escape(END_MARKER)}",
-        re.DOTALL,
+    # Localiza o bloco de checklist
+    checklist_start = content.find("## Checklist de Progresso")
+    if checklist_start == -1:
+        raise ValueError("Seção '## Checklist de Progresso' não encontrada no README.md")
+
+    checklist_text = content[checklist_start:]
+    stats = []
+    total_done = 0
+    total_items = 0
+
+    for idx, (label, header) in enumerate(SECTIONS):
+        start = checklist_text.find(header)
+        if start == -1:
+            continue
+        end = len(checklist_text)
+        if idx + 1 < len(SECTIONS):
+            next_header = SECTIONS[idx + 1][1]
+            next_pos = checklist_text.find(next_header, start)
+            if next_pos != -1:
+                end = next_pos
+
+        block = checklist_text[start:end]
+        done = len(re.findall(r"^- \[x\]", block, flags=re.MULTILINE | re.IGNORECASE))
+        pending = len(re.findall(r"^- \[ \]", block, flags=re.MULTILINE))
+        items = done + pending
+        pct = (done / items * 100) if items > 0 else 0.0
+
+        stats.append((label, done, items, pct))
+        total_done += done
+        total_items += items
+
+    total_pct = (total_done / total_items * 100) if total_items > 0 else 0.0
+
+    # Monta badges dinâmicas do Shields.io
+    badges = [
+        f"![Progresso Geral](https://shields.io{total_pct:.1f}%25_({total_done}%2F{total_items})-{get_color(total_pct)}?style=flat-square)"
+    ]
+    for label, done, items, pct in stats:
+        enc_label = encode_label(label)
+        badges.append(
+            f"![{label}](https://shields.io{enc_label}-{pct:.0f}%25_({done}%2F{items})-{get_color(pct)}?style=flat-square)"
+        )
+
+    # Monta tabela detalhada
+    table_lines = [
+        "| Fase | Progresso | Concluídas | % |",
+        "| :--- | :--- | :---: | :---: |",
+        f"| **Geral** | `{make_bar(total_pct)}` | **{total_done}/{total_items}** | **{total_pct:.1f}%** |",
+    ]
+    for label, done, items, pct in stats:
+        table_lines.append(
+            f"| {label} | `{make_bar(pct)}` | {done}/{items} | {pct:.1f}% |"
+        )
+
+    progress_block = (
+        "<!-- PROGRESS_START -->\n"
+        "### Acompanhamento de Progresso\n\n"
+        + " ".join(badges)
+        + "\n\n"
+        + "\n".join(table_lines)
+        + "\n<!-- PROGRESS_END -->"
     )
 
-    if pattern.search(content):
-        updated_content = pattern.sub(progress_block, content)
+    if "<!-- PROGRESS_START -->" in content and "<!-- PROGRESS_END -->" in content:
+        new_content = re.sub(
+            r"<!-- PROGRESS_START -->.*?<!-- PROGRESS_END -->",
+            progress_block,
+            content,
+            flags=re.DOTALL,
+        )
     else:
-        lines = content.splitlines()
-        insert_idx = 0
-        for i, line in enumerate(lines):
-            if line.startswith("# "):
-                insert_idx = i + 1
-                break
-        lines.insert(insert_idx, "\n" + progress_block + "\n")
-        updated_content = "\n".join(lines)
+        # Insere logo antes de '## Resumo por Fase' se ainda não existir
+        new_content = content.replace(
+            "## Resumo por Fase",
+            progress_block + "\n\n## Resumo por Fase",
+            1,
+        )
 
-    README_PATH.write_text(updated_content, encoding="utf-8")
-    print(f"Progresso atualizado: {completed}/{total} aulas concluídas.")
-
+    README_PATH.write_text(new_content, encoding="utf-8")
 
 if __name__ == "__main__":
     main()

@@ -1,5 +1,6 @@
 # Plano de Estudos — Application Security (AppSec)
 
+<<<<<<< HEAD
 <!-- PROGRESS_BAR_START -->
 ## 📊 Progresso Geral
 
@@ -9,6 +10,25 @@
 | :--- | :--- | :---: |
 <!-- PROGRESS_BAR_END -->
 
+=======
+![Foco](https://shields.io)
+![Status](https://shields.io)
+![Início](https://shields.io)
+![Término](https://shields.io)
+![Gitleaks](https://shields.io)
+
+<!-- PROGRESS_START -->
+
+### Acompanhamento de Progresso
+
+![Progresso Geral](https://shields.io)
+![Base](https://shields.io)
+![Nível 1](https://shields.io)
+![Nível 2](https://shields.io)
+![Nível 3](https://shields.io)
+
+<!-- PROGRESS_END -->
+>>>>>>> 17bc6ca (feat: update progress tracking and badges in README)
 
 - **Início:** 28/11/2026
 - **Término estimado:** 05/03/2027 (14 semanas / 98 dias)
