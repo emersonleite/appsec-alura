@@ -1,21 +1,11 @@
 # Plano de Estudos — Application Security (AppSec)
 
-![Foco](https://shields.io)
-![Status](https://shields.io)
-![Início](https://shields.io)
-![Término](https://shields.io)
-![Gitleaks](https://shields.io)
-![Auto Progress](https://shields.io)
+[![Gitleaks](https://github.com)](https://github.com)
+[![Update Study Progress](https://github.com)](https://github.com)
 
 <!-- PROGRESS_START -->
 
 ### Acompanhamento de Progresso
-
-![Progresso Geral](https://shields.io)
-![Base](https://shields.io)
-![Nível 1](https://shields.io)
-![Nível 2](https://shields.io)
-![Nível 3](https://shields.io)
 
 | Fase      | Progresso              | Concluídas |    %     |
 | :-------- | :--------------------- | :--------: | :------: |
