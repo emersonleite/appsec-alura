@@ -1,0 +1,29 @@
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Ferramentas de análise / relatórios temporários
+*.pcap
+*.pcapng
+*.sarif
+zap_report*
+semgrep_results*
+
+# Sistemas Operacionais e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
