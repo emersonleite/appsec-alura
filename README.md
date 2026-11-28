@@ -1,21 +1,11 @@
 # Plano de Estudos — Application Security (AppSec)
 
-<<<<<<< HEAD
-<!-- PROGRESS_BAR_START -->
-## 📊 Progresso Geral
-
-**Concluído:** `0/0` aulas — `[░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0.0%`
-
-| Fase | Progresso | Concluídas |
-| :--- | :--- | :---: |
-<!-- PROGRESS_BAR_END -->
-
-=======
 ![Foco](https://shields.io)
 ![Status](https://shields.io)
 ![Início](https://shields.io)
 ![Término](https://shields.io)
 ![Gitleaks](https://shields.io)
+![Auto Progress](https://shields.io)
 
 <!-- PROGRESS_START -->
 
@@ -27,8 +17,15 @@
 ![Nível 2](https://shields.io)
 ![Nível 3](https://shields.io)
 
+| Fase      | Progresso              | Concluídas |    %     |
+| :-------- | :--------------------- | :--------: | :------: |
+| **Geral** | `░░░░░░░░░░░░░░░░░░░░` | **0/142**  | **0.0%** |
+| Base      | `░░░░░░░░░░░░░░░░░░░░` |    0/26    |   0.0%   |
+| Nível 1   | `░░░░░░░░░░░░░░░░░░░░` |    0/49    |   0.0%   |
+| Nível 2   | `░░░░░░░░░░░░░░░░░░░░` |    0/27    |   0.0%   |
+| Nível 3   | `░░░░░░░░░░░░░░░░░░░░` |    0/40    |   0.0%   |
+
 <!-- PROGRESS_END -->
->>>>>>> 17bc6ca (feat: update progress tracking and badges in README)
 
 - **Início:** 28/11/2026
 - **Término estimado:** 05/03/2027 (14 semanas / 98 dias)
@@ -50,9 +47,11 @@
 ```text
 appsec-study-plan/
 ├── .github/
+│   ├── dependabot.yml
 │   ├── scripts/
 │   │   └── update_progress.py
 │   └── workflows/
+│       ├── gitleaks.yml
 │       └── update-progress.yml
 ├── docs/
 │   └── TEMPLATE_AULA.md
@@ -61,6 +60,7 @@ appsec-study-plan/
 ├── 02-nivel-2/
 ├── 03-nivel-3/
 ├── labs/
+│   └── README.md
 ├── .gitignore
 ├── README.md
 └── setup_repo.py
@@ -148,24 +148,3 @@ appsec-study-plan/
 | Dia 44 | 10/01/2027 | NÍVEL 1 • Segurança de APIs    | API1:2023 – Broken Object Level Authorization; API2:2023 – Broken Authentication (1/2)                                                                | 59 min |      83 min       |
 | Dia 45 | 11/01/2027 | NÍVEL 1 • Segurança de APIs    | API2:2023 – Broken Authentication (2/2); API3:2023 – Broken Object Property Level Authorization; API4:2023 – Unrestricted Resource Consumption        | 65 min |      91 min       |
 | Dia 46 | 12/01/2027 | NÍVEL 1 • Segurança de APIs    | API5:2023 – Broken Function Level Authorization; API6:2023 – Unrestricted Access to Sensitive Business Flows; API7:2023 – Server Side Request Forgery | 69 min |      97 min       |
-| Dia 47 | 13/01/2027 | NÍVEL 1 • Segurança de APIs    | API8:2023 – Security Misconfiguration; API9:2023 – Improper Inventory Management                                                                      | 59 min |      83 min       |
-| Dia 48 | 14/01/2027 | NÍVEL 1 • Segurança de APIs    | API10:2023 – Unsafe Consumption of APIs; Segurança em GraphQL                                                                                         | 55 min |      77 min       |
-| Dia 49 | 15/01/2027 | NÍVEL 1 • Gestão de Segredos   | Fundamentos de gestão de segredos; Boas e más práticas para lidar com segredos; Introdução ao HashiCorp Vault                                         | 77 min |      108 min      |
-
-### Semana 08 (16/01/2027 a 22/01/2027)
-
-| Dia    | Data       | Fase / Módulo                  | Aula                                                                                  | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :----------------------------- | :------------------------------------------------------------------------------------ | :----: | :---------------: |
-| Dia 50 | 16/01/2027 | NÍVEL 1 • Gestão de Segredos   | Controle de acesso ao Vault                                                           | 49 min |      69 min       |
-| Dia 51 | 17/01/2027 | NÍVEL 1 • Gestão de Segredos   | Rotação, revogação e segredos dinâmicos; Detecção de segredos em código-fonte         | 44 min |      62 min       |
-| Dia 52 | 18/01/2027 | NÍVEL 1 • Modelagem de Ameaças | Introdução à modelagem de ameaças; Passo 1 - Decompondo a aplicação (1/2)             | 48 min |      67 min       |
-| Dia 53 | 19/01/2027 | NÍVEL 1 • Modelagem de Ameaças | Passo 1 - Decompondo a aplicação (2/2); Passo 2 - Determinar e categorizar as ameaças | 52 min |      73 min       |
-| Dia 54 | 20/01/2027 | NÍVEL 1 • Modelagem de Ameaças | Mitigando riscos #1; Mitigando riscos #2                                              | 70 min |      98 min       |
-| Dia 55 | 21/01/2027 | NÍVEL 2 • SAST                 | Fundamentos da análise estática; Ferramentas SAST                                     | 73 min |      102 min      |
-| Dia 56 | 22/01/2027 | NÍVEL 2 • SAST                 | Gestão de resultados; Customização de regras e políticas                              | 57 min |      80 min       |
-
-### Semana 09 (23/01/2027 a 29/01/2027)
-
-| Dia    | Data       | Fase / Módulo        | Aula                                                                                  | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :------------------- | :------------------------------------------------------------------------------------ | :----: | :---------------: |
-| Dia 57 | 23/01/2027 | NÍVEL 2 • SAST / SCA | SAST integrado ao pipeline; Fundamentos da composição de software; Ferramentas de SCA | 76 min |      106 min      |
