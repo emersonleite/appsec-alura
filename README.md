@@ -6,13 +6,13 @@
 <!-- PROGRESS_START -->
 ### Acompanhamento de Progresso
 
-| Fase | Progresso | Concluídas | % |
-| :--- | :--- | :---: | :---: |
-| **Geral** | `░░░░░░░░░░░░░░░░░░░░` | **1/142** | **0.7%** |
-| Base | `█░░░░░░░░░░░░░░░░░░░` | 1/26 | 3.8% |
-| Nível 1 | `░░░░░░░░░░░░░░░░░░░░` | 0/49 | 0.0% |
-| Nível 2 | `░░░░░░░░░░░░░░░░░░░░` | 0/27 | 0.0% |
-| Nível 3 | `░░░░░░░░░░░░░░░░░░░░` | 0/40 | 0.0% |
+| Fase | Progresso | Aulas concluídas | Minutos concluídos | % |
+| :--- | :--- | :---: | :---: | :---: |
+| **Geral** | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | **1/142** | **98/5.676 min** | **1.7%** |
+| Base | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 1/26 | 98/1.591 min | 6.2% |
+| Nível 1 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/49 | 0/1.477 min | 0.0% |
+| Nível 2 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/27 | 0/1.094 min | 0.0% |
+| Nível 3 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/40 | 0/1.514 min | 0.0% |
 <!-- PROGRESS_END -->
 
 - **Início:** 28/11/2026
@@ -140,7 +140,7 @@ appsec-study-plan/
 
 ## Checklist de Progresso
 
-Marque cada aula concluída trocando `[ ]` por `[x]`. O resumo de progresso e a data estimada para término são atualizados automaticamente quando você envia essa alteração para `main`. A previsão considera o ritmo médio de conclusão desde a data de início; as datas do cronograma diário permanecem como planejadas. Para atualizar localmente, execute `python .github/scripts/update_progress.py`.
+Marque cada aula concluída trocando `[ ]` por `[x]`. O percentual de progresso é calculado pelos minutos de vídeo concluídos, não pela quantidade de aulas; o quadro também mostra os minutos realizados e o total por fase. O resumo e a data estimada para término são atualizados automaticamente quando você envia essa alteração para `main`. A previsão considera o ritmo médio de minutos concluídos desde a data de início; as datas do cronograma diário permanecem como planejadas. Para atualizar localmente, execute `python .github/scripts/update_progress.py`.
 
 ### BASE
 

@@ -14,14 +14,23 @@ SECTIONS = [
     ("Nível 2", "### NÍVEL 2"),
     ("Nível 3", "### NÍVEL 3"),
 ]
+ITEM_PATTERN = re.compile(
+    r"^\*\*.+?\*\* — (?P<minutes>\d+) min\r?\n\r?\n- "
+    r"\[(?P<completed>[ xX])\] Concluída$",
+    flags=re.MULTILINE,
+)
 
 
-def make_bar(pct: float, length: int = 20) -> str:
+def make_bar(pct: float, length: int = 50) -> str:
     filled = round((pct / 100) * length)
     return "█" * filled + "░" * (length - filled)
 
 
-def estimate_end_date(content: str, done: int, items: int) -> date:
+def format_minutes(minutes: int) -> str:
+    return f"{minutes:,}".replace(",", ".")
+
+
+def estimate_end_date(content: str, completed_minutes: int, total_minutes: int) -> date:
     schedule_match = SCHEDULE_PATTERN.search(content)
     if schedule_match is None:
         raise ValueError("Datas do cronograma não encontradas no README.md")
@@ -32,10 +41,12 @@ def estimate_end_date(content: str, done: int, items: int) -> date:
     )
     today = date.today()
     elapsed_days = (today - start_date).days
-    if done == 0 or items == 0 or elapsed_days <= 0:
+    if completed_minutes == 0 or total_minutes == 0 or elapsed_days <= 0:
         return planned_end_date
 
-    projected_days = (elapsed_days * items + done - 1) // done
+    projected_days = (
+        elapsed_days * total_minutes + completed_minutes - 1
+    ) // completed_minutes
     return start_date + timedelta(days=projected_days)
 
 
@@ -50,6 +61,8 @@ def main():
     stats = []
     total_done = 0
     total_items = 0
+    total_completed_minutes = 0
+    total_minutes = 0
 
     for idx, (label, header) in enumerate(SECTIONS):
         start = checklist_text.find(header)
@@ -63,26 +76,52 @@ def main():
                 end = next_pos
 
         block = checklist_text[start:end]
-        done = len(re.findall(r"^- \[x\]", block, flags=re.MULTILINE | re.IGNORECASE))
-        pending = len(re.findall(r"^- \[ \]", block, flags=re.MULTILINE))
-        items = done + pending
-        pct = (done / items * 100) if items > 0 else 0.0
+        checklist_items = list(ITEM_PATTERN.finditer(block))
+        checkbox_count = len(
+            re.findall(
+                r"^- \[(?:x| )\] Concluída$",
+                block,
+                flags=re.MULTILINE | re.IGNORECASE,
+            )
+        )
+        if len(checklist_items) != checkbox_count:
+            raise ValueError(
+                f"Nem todas as aulas de {label} têm duração e status reconhecíveis"
+            )
 
-        stats.append((label, done, items, pct))
+        done = sum(item.group("completed").lower() == "x" for item in checklist_items)
+        items = len(checklist_items)
+        completed_minutes = sum(
+            int(item.group("minutes"))
+            for item in checklist_items
+            if item.group("completed").lower() == "x"
+        )
+        minutes = sum(int(item.group("minutes")) for item in checklist_items)
+        pct = (completed_minutes / minutes * 100) if minutes > 0 else 0.0
+
+        stats.append((label, done, items, completed_minutes, minutes, pct))
         total_done += done
         total_items += items
+        total_completed_minutes += completed_minutes
+        total_minutes += minutes
 
-    total_pct = (total_done / total_items * 100) if total_items > 0 else 0.0
-    estimated_end = estimate_end_date(content, total_done, total_items)
+    total_pct = (
+        total_completed_minutes / total_minutes * 100 if total_minutes > 0 else 0.0
+    )
+    estimated_end = estimate_end_date(
+        content, total_completed_minutes, total_minutes
+    )
 
     table_lines = [
-        "| Fase | Progresso | Concluídas | % |",
-        "| :--- | :--- | :---: | :---: |",
-        f"| **Geral** | `{make_bar(total_pct)}` | **{total_done}/{total_items}** | **{total_pct:.1f}%** |",
+        "| Fase | Progresso | Aulas concluídas | Minutos concluídos | % |",
+        "| :--- | :--- | :---: | :---: | :---: |",
+        f"| **Geral** | `{make_bar(total_pct)}` | **{total_done}/{total_items}** | **{format_minutes(total_completed_minutes)}/{format_minutes(total_minutes)} min** | **{total_pct:.1f}%** |",
     ]
-    for label, done, items, pct in stats:
+    for label, done, items, completed_minutes, minutes, pct in stats:
         table_lines.append(
-            f"| {label} | `{make_bar(pct)}` | {done}/{items} | {pct:.1f}% |"
+            f"| {label} | `{make_bar(pct)}` | {done}/{items} | "
+            f"{format_minutes(completed_minutes)}/{format_minutes(minutes)} min | "
+            f"{pct:.1f}% |"
         )
 
     progress_block = (
