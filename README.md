@@ -138,3 +138,625 @@ appsec-study-plan/
 | Dia 44 | 10/01/2027 | NÍVEL 1 • Segurança de APIs    | API1:2023 – Broken Object Level Authorization; API2:2023 – Broken Authentication (1/2)                                                                | 59 min |      83 min       |
 | Dia 45 | 11/01/2027 | NÍVEL 1 • Segurança de APIs    | API2:2023 – Broken Authentication (2/2); API3:2023 – Broken Object Property Level Authorization; API4:2023 – Unrestricted Resource Consumption        | 65 min |      91 min       |
 | Dia 46 | 12/01/2027 | NÍVEL 1 • Segurança de APIs    | API5:2023 – Broken Function Level Authorization; API6:2023 – Unrestricted Access to Sensitive Business Flows; API7:2023 – Server Side Request Forgery | 69 min |      97 min       |
+
+## Checklist de Progresso
+
+Marque cada aula concluída trocando `[ ]` por `[x]`. O resumo no início do README é atualizado automaticamente quando você envia essa alteração para `main`; para atualizar localmente, execute `python .github/scripts/update_progress.py`.
+
+### BASE
+
+#### Fundamentos de Segurança
+
+**Ativos e a tríade CIA** — 98 min
+
+- [x] Concluída
+
+**Quem ataca, por quê e com quais armas** — 88 min
+
+- [ ] Concluída
+
+**Anatomia de um ataque** — 81 min
+
+- [ ] Concluída
+
+**Identidade e design seguro** — 108 min
+
+- [ ] Concluída
+
+**A vida de uma vulnerabilidade** — 97 min
+
+- [ ] Concluída
+
+**Risco, frameworks e o seu lugar na área** — 72 min
+
+- [ ] Concluída
+
+#### Linux para Segurança
+
+**Terminal e sistema de arquivos com olhar de segurança** — 74 min
+
+- [ ] Concluída
+
+**Usuários, grupos e permissões** — 91 min
+
+- [ ] Concluída
+
+**Processos, serviços e portas** — 53 min
+
+- [ ] Concluída
+
+**O shell como ferramenta** — 69 min
+
+- [ ] Concluída
+
+**Logs e auditoria** — 38 min
+
+- [ ] Concluída
+
+**Investigação e Hardening de um servidor comprometido** — 50 min
+
+- [ ] Concluída
+
+#### Redes para Segurança
+
+**Fundamentos de redes** — 25 min
+
+- [ ] Concluída
+
+**Camada de rede** — 30 min
+
+- [ ] Concluída
+
+**Camada de transporte** — 32 min
+
+- [ ] Concluída
+
+**Camada de aplicação** — 43 min
+
+- [ ] Concluída
+
+**Dispositivos de segurança de redes** — 39 min
+
+- [ ] Concluída
+
+**Proxy, VPN e segmentação de redes** — 24 min
+
+- [ ] Concluída
+
+**Análise de tráfego de redes** — 63 min
+
+- [ ] Concluída
+
+#### Criptografia
+
+**Introdução à criptografia** — 40 min
+
+- [ ] Concluída
+
+**Criptografia simétrica** — 79 min
+
+- [ ] Concluída
+
+**Criptografia assimétrica** — 75 min
+
+- [ ] Concluída
+
+**Funções de hash** — 50 min
+
+- [ ] Concluída
+
+**Assinaturas digitais, certificados e PKI** — 55 min
+
+- [ ] Concluída
+
+**Utilização da criptografia e boas práticas** — 58 min
+
+- [ ] Concluída
+
+**O futuro da criptografia** — 59 min
+
+- [ ] Concluída
+
+### NÍVEL 1
+
+#### SSDLC e AppSec
+
+**Introdução ao AppSec e ao SSDLC** — 32 min
+
+- [ ] Concluída
+
+**Requisitos e design seguro** — 31 min
+
+- [ ] Concluída
+
+**Desenvolvimento seguro** — 24 min
+
+- [ ] Concluída
+
+**Testes de segurança** — 42 min
+
+- [ ] Concluída
+
+**Segurança na implantação, operação e manutenção** — 12 min
+
+- [ ] Concluída
+
+**Frameworks de maturidade e cultura em AppSec** — 23 min
+
+- [ ] Concluída
+
+#### OWASP Top 10
+
+**Fundamentos de codificação segura** — 28 min
+
+- [ ] Concluída
+
+**A01: Broken Access Control** — 39 min
+
+- [ ] Concluída
+
+**A02: Cryptographic Failures** — 18 min
+
+- [ ] Concluída
+
+**A03: Injection** — 19 min
+
+- [ ] Concluída
+
+**A04: Insecure Design** — 16 min
+
+- [ ] Concluída
+
+**A05: Security Misconfiguration** — 24 min
+
+- [ ] Concluída
+
+**A06: Vulnerable and Outdated Components** — 21 min
+
+- [ ] Concluída
+
+**A07: Identification and Authentication Failures** — 16 min
+
+- [ ] Concluída
+
+**A08: Software and Data Integrity Failures** — 14 min
+
+- [ ] Concluída
+
+**A09: Security Logging and Monitoring Failures** — 17 min
+
+- [ ] Concluída
+
+**A10: Server-Side Request Forgery** — 15 min
+
+- [ ] Concluída
+
+#### Segurança Web
+
+**Arquitetura da segurança Web** — 74 min
+
+- [ ] Concluída
+
+**Prevenindo ataques de injection** — 53 min
+
+- [ ] Concluída
+
+**Combatendo XSS** — 46 min
+
+- [ ] Concluída
+
+**Autenticação em aplicações Web** — 59 min
+
+- [ ] Concluída
+
+**Autorização em aplicações Web** — 29 min
+
+- [ ] Concluída
+
+**Segurança no client-side** — 32 min
+
+- [ ] Concluída
+
+**Segurança em upload de arquivos** — 42 min
+
+- [ ] Concluída
+
+**Combatendo CSRF e SSRF** — 32 min
+
+- [ ] Concluída
+
+**CORS e Open Redirect** — 34 min
+
+- [ ] Concluída
+
+#### Segurança de APIs
+
+**Fundamentos de segurança em APIs** — 38 min
+
+- [ ] Concluída
+
+**API1:2023 – Broken Object Level Authorization** — 30 min
+
+- [ ] Concluída
+
+**API2:2023 – Broken Authentication** — 59 min
+
+- [ ] Concluída
+
+**API3:2023 – Broken Object Property Level Authorization** — 15 min
+
+- [ ] Concluída
+
+**API4:2023 – Unrestricted Resource Consumption** — 20 min
+
+- [ ] Concluída
+
+**API5:2023 – Broken Function Level Authorization** — 27 min
+
+- [ ] Concluída
+
+**API6:2023 – Unrestricted Access to Sensitive Business Flows** — 23 min
+
+- [ ] Concluída
+
+**API7:2023 – Server Side Request Forgery** — 19 min
+
+- [ ] Concluída
+
+**API8:2023 – Security Misconfiguration** — 36 min
+
+- [ ] Concluída
+
+**API9:2023 – Improper Inventory Management** — 23 min
+
+- [ ] Concluída
+
+**API10:2023 – Unsafe Consumption of APIs** — 33 min
+
+- [ ] Concluída
+
+**Segurança em GraphQL** — 22 min
+
+- [ ] Concluída
+
+#### Gestão de Segredos
+
+**Fundamentos de gestão de segredos** — 30 min
+
+- [ ] Concluída
+
+**Boas e más práticas para lidar com segredos** — 20 min
+
+- [ ] Concluída
+
+**Introdução ao HashiCorp Vault** — 27 min
+
+- [ ] Concluída
+
+**Controle de acesso ao Vault** — 49 min
+
+- [ ] Concluída
+
+**Rotação, revogação e segredos dinâmicos** — 28 min
+
+- [ ] Concluída
+
+**Detecção de segredos em código-fonte** — 16 min
+
+- [ ] Concluída
+
+#### Modelagem de Ameaças
+
+**Introdução à modelagem de ameaças** — 24 min
+
+- [ ] Concluída
+
+**Passo 1 - Decompondo a aplicação** — 48 min
+
+- [ ] Concluída
+
+**Passo 2 - Determinar e categorizar as ameaças** — 28 min
+
+- [ ] Concluída
+
+**Mitigando riscos #1** — 36 min
+
+- [ ] Concluída
+
+**Mitigando riscos #2** — 34 min
+
+- [ ] Concluída
+
+### NÍVEL 2
+
+#### SAST
+
+**Fundamentos da análise estática** — 39 min
+
+- [ ] Concluída
+
+**Ferramentas SAST** — 34 min
+
+- [ ] Concluída
+
+**Gestão de resultados** — 34 min
+
+- [ ] Concluída
+
+**Customização de regras e políticas** — 23 min
+
+- [ ] Concluída
+
+**SAST integrado ao pipeline** — 34 min
+
+- [ ] Concluída
+
+#### SCA
+
+**Fundamentos da composição de software** — 16 min
+
+- [ ] Concluída
+
+**Ferramentas de SCA** — 26 min
+
+- [ ] Concluída
+
+**Gerenciamento de licenças e riscos de conformidade** — 14 min
+
+- [ ] Concluída
+
+**Estratégias de remediação e gerenciamento** — 25 min
+
+- [ ] Concluída
+
+**Automação e SBOM** — 18 min
+
+- [ ] Concluída
+
+#### DAST
+
+**Fundamentos do DAST** — 48 min
+
+- [ ] Concluída
+
+**DAST em aplicações com autenticação** — 18 min
+
+- [ ] Concluída
+
+**DAST para API's** — 22 min
+
+- [ ] Concluída
+
+**Gestão de resultados e achados** — 40 min
+
+- [ ] Concluída
+
+**Automação de DAST em CI/CD** — 47 min
+
+- [ ] Concluída
+
+#### Segurança em CI/CD
+
+**Introdução à segurança em CI/CD** — 50 min
+
+- [ ] Concluída
+
+**Protegendo o ambiente de CI/CD** — 53 min
+
+- [ ] Concluída
+
+**Gestão de segredos em CI/CD** — 39 min
+
+- [ ] Concluída
+
+**SAST e SCA em pipelines** — 43 min
+
+- [ ] Concluída
+
+**DAST e testes de segurança em pipelines** — 37 min
+
+- [ ] Concluída
+
+**Security Gates e gestão de resultados** — 34 min
+
+- [ ] Concluída
+
+#### Segurança Mobile
+
+**Introdução à segurança Mobile** — 44 min
+
+- [ ] Concluída
+
+**OWASP Mobile Top 10** — 32 min
+
+- [ ] Concluída
+
+**MASA - Análise estática de segurança Mobile** — 106 min
+
+- [ ] Concluída
+
+**MADA - Análise dinâmica de segurança mobile** — 115 min
+
+- [ ] Concluída
+
+**Proteção de dados e comunicação segura** — 54 min
+
+- [ ] Concluída
+
+**Hardening, prevenção de tampering e RASP** — 49 min
+
+- [ ] Concluída
+
+### NÍVEL 3
+
+#### Logging e Observabilidade
+
+**Fundamentos de logging para AppSec** — 44 min
+
+- [ ] Concluída
+
+**Monitoramento de segurança de aplicações** — 38 min
+
+- [ ] Concluída
+
+**Métricas e KPIs em AppSec** — 30 min
+
+- [ ] Concluída
+
+**Dashboards e relatórios de AppSec** — 31 min
+
+- [ ] Concluída
+
+**Comunicação estratégica em AppSec** — 29 min
+
+- [ ] Concluída
+
+**Playbooks de respostas a incidentes em AppSec** — 36 min
+
+- [ ] Concluída
+
+#### Requisitos de Segurança
+
+**Fundamentos dos requisitos de segurança** — 13 min
+
+- [ ] Concluída
+
+**Integração dos requisitos ao SDLC** — 14 min
+
+- [ ] Concluída
+
+**Requisitos regulatórios e de conformidade** — 22 min
+
+- [ ] Concluída
+
+**Definição de requisitos técnicos de segurança** — 22 min
+
+- [ ] Concluída
+
+**Secure Defaults** — 12 min
+
+- [ ] Concluída
+
+**Documentação, comunicação e manutenção** — 14 min
+
+- [ ] Concluída
+
+#### OWASP ASVS
+
+**Introdução ao OWASP ASVS** — 36 min
+
+- [ ] Concluída
+
+**Níveis de Verificação do ASVS** — 44 min
+
+- [ ] Concluída
+
+**Estrutura, organização e uso do ASVS** — 30 min
+
+- [ ] Concluída
+
+**Fundamentos e controles iniciais do ASVS** — 42 min
+
+- [ ] Concluída
+
+**Controles de identidade, criptografia e comunicação segura** — 38 min
+
+- [ ] Concluída
+
+**Governança e monitoramento** — 29 min
+
+- [ ] Concluída
+
+**Aplicações práticas do ASVS** — 39 min
+
+- [ ] Concluída
+
+#### Gestão de Vulnerabilidades
+
+**Fundamentos da gestão de vulnerabilidades** — 32 min
+
+- [ ] Concluída
+
+**Classificação e priorização** — 36 min
+
+- [ ] Concluída
+
+**SLAs e governança de remediação** — 53 min
+
+- [ ] Concluída
+
+**Frameworks de gestão de vulnerabilidades** — 23 min
+
+- [ ] Concluída
+
+**Bug Bounty e VDP** — 24 min
+
+- [ ] Concluída
+
+**Métricas e comunicação** — 27 min
+
+- [ ] Concluída
+
+#### Programas de AppSec
+
+**Fundamentos e objetivos de programas de AppSec** — 24 min
+
+- [ ] Concluída
+
+**Estratégia, risco e alinhamento ao negócio** — 26 min
+
+- [ ] Concluída
+
+**Modelos de maturidade em AppSec** — 18 min
+
+- [ ] Concluída
+
+**Políticas, padrões e diretrizes de AppSec** — 27 min
+
+- [ ] Concluída
+
+**Security Champions** — 26 min
+
+- [ ] Concluída
+
+**Integração de AppSec e construção de cultura** — 15 min
+
+- [ ] Concluída
+
+**Métricas e melhoria contínua** — 17 min
+
+- [ ] Concluída
+
+#### OWASP SAMM
+
+**Fundamentos do OWASP SAMM** — 33 min
+
+- [ ] Concluída
+
+**Preparação para adoção do SAMM** — 43 min
+
+- [ ] Concluída
+
+**Função de negócios: Governança** — 102 min
+
+- [ ] Concluída
+
+**Função de negócios: Design** — 88 min
+
+- [ ] Concluída
+
+**Função de negócios: Implementação** — 69 min
+
+- [ ] Concluída
+
+**Função de negócios: Verificação** — 84 min
+
+- [ ] Concluída
+
+**Função de negócios: Operações** — 80 min
+
+- [ ] Concluída
+
+**Construindo o Roadmap de evolução SAMM** — 104 min
+
+- [ ] Concluída
