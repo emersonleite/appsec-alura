@@ -7,6 +7,11 @@ SCHEDULE_PATTERN = re.compile(
     r"^## Cronograma Diário \((\d{2}/\d{2}/\d{4}) a (\d{2}/\d{2}/\d{4})\)$",
     flags=re.MULTILINE,
 )
+SCHEDULE_DAY_PATTERN = re.compile(
+    r"^\| Dia\s+(?P<day>\d+) \|[^|]*\|[^|]*\|[^|]*\|\s*"
+    r"(?P<minutes>\d+)\s+min\s*\|",
+    flags=re.MULTILINE,
+)
 
 SECTIONS = [
     ("Base", "### BASE"),
@@ -30,7 +35,12 @@ def format_minutes(minutes: int) -> str:
     return f"{minutes:,}".replace(",", ".")
 
 
-def estimate_end_date(content: str, completed_minutes: int, total_minutes: int) -> date:
+def estimate_end_date(
+    content: str,
+    completed_minutes: int,
+    total_minutes: int,
+    today: date | None = None,
+) -> date:
     schedule_match = SCHEDULE_PATTERN.search(content)
     if schedule_match is None:
         raise ValueError("Datas do cronograma não encontradas no README.md")
@@ -39,15 +49,54 @@ def estimate_end_date(content: str, completed_minutes: int, total_minutes: int) 
         datetime.strptime(value, "%d/%m/%Y").date()
         for value in schedule_match.groups()
     )
-    today = date.today()
-    elapsed_days = (today - start_date).days
-    if completed_minutes == 0 or total_minutes == 0 or elapsed_days <= 0:
+    today = today or date.today()
+    elapsed_days = (today - start_date).days + 1
+    if elapsed_days <= 0:
         return planned_end_date
 
-    projected_days = (
-        elapsed_days * total_minutes + completed_minutes - 1
-    ) // completed_minutes
-    return start_date + timedelta(days=projected_days)
+    checklist_start = content.find("## Checklist de Progresso", schedule_match.end())
+    schedule_text = content[
+        schedule_match.end() : checklist_start if checklist_start != -1 else None
+    ]
+    schedule_days = [
+        (int(match.group("day")), int(match.group("minutes")))
+        for match in SCHEDULE_DAY_PATTERN.finditer(schedule_text)
+    ]
+    if not schedule_days:
+        raise ValueError("Dias do cronograma não encontrados no README.md")
+
+    planned_days = (planned_end_date - start_date).days + 1
+    if [day for day, _ in schedule_days] != list(
+        range(1, len(schedule_days) + 1)
+    ):
+        raise ValueError("Dias do cronograma devem ser sequenciais e começar no Dia 01")
+    if len(schedule_days) > planned_days:
+        raise ValueError("Cronograma diário excede o período planejado")
+
+    scheduled_minutes = sum(minutes for _, minutes in schedule_days)
+    remaining_days = planned_days - len(schedule_days)
+    remaining_minutes = total_minutes - scheduled_minutes
+    if remaining_minutes < 0 or (remaining_days == 0 and remaining_minutes > 0):
+        raise ValueError("Duração do cronograma não corresponde à carga horária total")
+
+    completed_plan_days = 0
+    minutes_through_day = 0
+    for day, minutes in schedule_days:
+        minutes_through_day += minutes
+        if completed_minutes < minutes_through_day:
+            break
+        completed_plan_days = day
+
+    if completed_minutes > scheduled_minutes and remaining_days > 0:
+        if remaining_minutes == 0:
+            raise ValueError("Há minutos concluídos sem dias planejados correspondentes")
+        additional_minutes = min(completed_minutes, total_minutes) - scheduled_minutes
+        completed_plan_days += (
+            additional_minutes * remaining_days // remaining_minutes
+        )
+
+    days_ahead = completed_plan_days - elapsed_days
+    return planned_end_date - timedelta(days=days_ahead)
 
 
 def main():
