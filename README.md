@@ -2,25 +2,23 @@
 
 [![Gitleaks](https://github.com/emersonleite/appsec-alura/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/emersonleite/appsec-alura/actions/workflows/gitleaks.yml)
 [![Update Study Progress](https://github.com/emersonleite/appsec-alura/actions/workflows/update-progress.yml/badge.svg)](https://github.com/emersonleite/appsec-alura/actions/workflows/update-progress.yml)
-[![Progresso do plano](https://img.shields.io/badge/Progresso-1.7%25-blue)](#acompanhamento-de-progresso)
+[![Progresso do plano](https://img.shields.io/badge/Progresso-3.3%25-blue)](#acompanhamento-de-progresso)
 
 <!-- PROGRESS_START -->
-
 ### Acompanhamento de Progresso
 
-| Fase      | Progresso                                            | Aulas concluídas | Minutos concluídos |    %     |
-| :-------- | :--------------------------------------------------- | :--------------: | :----------------: | :------: |
-| **Geral** | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |    **1/142**     |  **98/5.676 min**  | **1.7%** |
-| Base      | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |       1/26       |    98/1.591 min    |   6.2%   |
-| Nível 1   | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |       0/49       |    0/1.477 min     |   0.0%   |
-| Nível 2   | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |       0/27       |    0/1.094 min     |   0.0%   |
-| Nível 3   | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |       0/40       |    0/1.514 min     |   0.0%   |
-
+| Fase | Progresso | Aulas concluídas | Minutos concluídos | % |
+| :--- | :--- | :---: | :---: | :---: |
+| **Geral** | `██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | **2/142** | **186/5.676 min** | **3.3%** |
+| Base | `██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 2/26 | 186/1.591 min | 11.7% |
+| Nível 1 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/49 | 0/1.477 min | 0.0% |
+| Nível 2 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/27 | 0/1.094 min | 0.0% |
+| Nível 3 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/40 | 0/1.514 min | 0.0% |
 <!-- PROGRESS_END -->
 
 - **Início:** 28/11/2026
 - **Término originalmente planejado:** 05/03/2027
-- **Término estimado atualizado:** 05/03/2027
+- **Término estimado atualizado:** 29/12/2026
 - **Ritmo:** Moderado (7 dias/semana • Velocidade 1.0x • Margem de +40% para prática e resumos)
 - **Carga horária:** 5.676 min de vídeo (94h 36m) • ~132h 30m estimadas no total
 
