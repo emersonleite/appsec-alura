@@ -5,15 +5,17 @@
 [![Progresso do plano](https://img.shields.io/badge/Progresso-3.3%25-blue)](#acompanhamento-de-progresso)
 
 <!-- PROGRESS_START -->
+
 ### Acompanhamento de Progresso
 
-| Fase | Progresso | Aulas concluídas | Minutos concluídos | % |
-| :--- | :--- | :---: | :---: | :---: |
-| **Geral** | `██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | **2/142** | **186/5.676 min** | **3.3%** |
-| Base | `██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 2/26 | 186/1.591 min | 11.7% |
-| Nível 1 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/49 | 0/1.477 min | 0.0% |
-| Nível 2 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/27 | 0/1.094 min | 0.0% |
-| Nível 3 | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` | 0/40 | 0/1.514 min | 0.0% |
+| Fase      | Progresso                                            | Aulas concluídas | Minutos concluídos |    %     |
+| :-------- | :--------------------------------------------------- | :--------------: | :----------------: | :------: |
+| **Geral** | `██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |    **2/142**     | **186/5.676 min**  | **3.3%** |
+| Base      | `██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |       2/26       |   186/1.591 min    |  11.7%   |
+| Nível 1   | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |       0/49       |    0/1.477 min     |   0.0%   |
+| Nível 2   | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |       0/27       |    0/1.094 min     |   0.0%   |
+| Nível 3   | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |       0/40       |    0/1.514 min     |   0.0%   |
+
 <!-- PROGRESS_END -->
 
 - **Início:** 28/11/2026
@@ -138,93 +140,93 @@ appsec-study-plan/
 | Dia 44 | 10/01/2027 | NÍVEL 1 • Segurança de APIs    | API1:2023 – Broken Object Level Authorization; API2:2023 – Broken Authentication (1/2)                                                                | 59 min |      83 min       |
 | Dia 45 | 11/01/2027 | NÍVEL 1 • Segurança de APIs    | API2:2023 – Broken Authentication (2/2); API3:2023 – Broken Object Property Level Authorization; API4:2023 – Unrestricted Resource Consumption        | 65 min |      91 min       |
 | Dia 46 | 12/01/2027 | NÍVEL 1 • Segurança de APIs    | API5:2023 – Broken Function Level Authorization; API6:2023 – Unrestricted Access to Sensitive Business Flows; API7:2023 – Server Side Request Forgery | 69 min |      97 min       |
-| Dia 47 | 13/01/2027 | NÍVEL 1 • Segurança de APIs    | API8:2023 – Security Misconfiguration; API9:2023 – Improper Inventory Management                                                                       | 59 min |      83 min       |
-| Dia 48 | 14/01/2027 | NÍVEL 1 • Segurança de APIs    | API10:2023 – Unsafe Consumption of APIs; Segurança em GraphQL                                                                                            | 55 min |      77 min       |
-| Dia 49 | 15/01/2027 | NÍVEL 1 • Gestão de Segredos   | Fundamentos de gestão de segredos; Boas e más práticas para lidar com segredos                                                                           | 50 min |      70 min       |
+| Dia 47 | 13/01/2027 | NÍVEL 1 • Segurança de APIs    | API8:2023 – Security Misconfiguration; API9:2023 – Improper Inventory Management                                                                      | 59 min |      83 min       |
+| Dia 48 | 14/01/2027 | NÍVEL 1 • Segurança de APIs    | API10:2023 – Unsafe Consumption of APIs; Segurança em GraphQL                                                                                         | 55 min |      77 min       |
+| Dia 49 | 15/01/2027 | NÍVEL 1 • Gestão de Segredos   | Fundamentos de gestão de segredos; Boas e más práticas para lidar com segredos                                                                        | 50 min |      70 min       |
 
 ### Semana 08 (16/01/2027 a 22/01/2027)
 
-| Dia    | Data       | Fase / Módulo                    | Aula                                                                                                    | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :------------------------------- | :------------------------------------------------------------------------------------------------------ | :----: | :---------------: |
-| Dia 50 | 16/01/2027 | NÍVEL 1 • Gestão de Segredos     | Introdução ao HashiCorp Vault; Controle de acesso ao Vault (Parte 1/2)                                  | 59 min |      83 min       |
-| Dia 51 | 17/01/2027 | NÍVEL 1 • Gestão de Segredos     | Controle de acesso ao Vault (Parte 2/2); Rotação, revogação e segredos dinâmicos; Detecção de segredos | 61 min |      85 min       |
-| Dia 52 | 18/01/2027 | NÍVEL 1 • Modelagem de Ameaças   | Introdução à modelagem de ameaças; Passo 1 - Decompondo a aplicação (Parte 1/2)                        | 59 min |      83 min       |
-| Dia 53 | 19/01/2027 | NÍVEL 1 • Modelagem de Ameaças   | Passo 1 - Decompondo a aplicação (Parte 2/2); Passo 2 - Determinar e categorizar as ameaças; Mitigando riscos #1 (Parte 1/2) | 59 min |      83 min       |
-| Dia 54 | 20/01/2027 | NÍVEL 1 • Modelagem de Ameaças   | Mitigando riscos #1 (Parte 2/2); Mitigando riscos #2                                                   | 52 min |      73 min       |
-| Dia 55 | 21/01/2027 | NÍVEL 2 • SAST                  | Fundamentos da análise estática; Ferramentas SAST (Parte 1/2)                                           | 59 min |      83 min       |
-| Dia 56 | 22/01/2027 | NÍVEL 2 • SAST                  | Ferramentas SAST (Parte 2/2); Gestão de resultados; Customização de regras e políticas (Parte 1/2)     | 59 min |      83 min       |
+| Dia    | Data       | Fase / Módulo                  | Aula                                                                                                                         | Vídeo  | Tempo Real (+40%) |
+| :----- | :--------- | :----------------------------- | :--------------------------------------------------------------------------------------------------------------------------- | :----: | :---------------: |
+| Dia 50 | 16/01/2027 | NÍVEL 1 • Gestão de Segredos   | Introdução ao HashiCorp Vault; Controle de acesso ao Vault (Parte 1/2)                                                       | 59 min |      83 min       |
+| Dia 51 | 17/01/2027 | NÍVEL 1 • Gestão de Segredos   | Controle de acesso ao Vault (Parte 2/2); Rotação, revogação e segredos dinâmicos; Detecção de segredos                       | 61 min |      85 min       |
+| Dia 52 | 18/01/2027 | NÍVEL 1 • Modelagem de Ameaças | Introdução à modelagem de ameaças; Passo 1 - Decompondo a aplicação (Parte 1/2)                                              | 59 min |      83 min       |
+| Dia 53 | 19/01/2027 | NÍVEL 1 • Modelagem de Ameaças | Passo 1 - Decompondo a aplicação (Parte 2/2); Passo 2 - Determinar e categorizar as ameaças; Mitigando riscos #1 (Parte 1/2) | 59 min |      83 min       |
+| Dia 54 | 20/01/2027 | NÍVEL 1 • Modelagem de Ameaças | Mitigando riscos #1 (Parte 2/2); Mitigando riscos #2                                                                         | 52 min |      73 min       |
+| Dia 55 | 21/01/2027 | NÍVEL 2 • SAST                 | Fundamentos da análise estática; Ferramentas SAST (Parte 1/2)                                                                | 59 min |      83 min       |
+| Dia 56 | 22/01/2027 | NÍVEL 2 • SAST                 | Ferramentas SAST (Parte 2/2); Gestão de resultados; Customização de regras e políticas (Parte 1/2)                           | 59 min |      83 min       |
 
 ### Semana 09 (23/01/2027 a 29/01/2027)
 
-| Dia    | Data       | Fase / Módulo                   | Aula                                                                                                     | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :------------------------------ | :------------------------------------------------------------------------------------------------------- | :----: | :---------------: |
-| Dia 57 | 23/01/2027 | NÍVEL 2 • SAST                  | Customização de regras e políticas (Parte 2/2); SAST integrado ao pipeline                               | 46 min |      64 min       |
-| Dia 58 | 24/01/2027 | NÍVEL 2 • SCA                   | Fundamentos da composição de software; Ferramentas de SCA; Gerenciamento de licenças e riscos            | 56 min |      78 min       |
-| Dia 59 | 25/01/2027 | NÍVEL 2 • SCA                   | Estratégias de remediação e gerenciamento; Automação e SBOM                                               | 43 min |      60 min       |
-| Dia 60 | 26/01/2027 | NÍVEL 2 • DAST                  | Fundamentos do DAST; DAST em aplicações com autenticação (Parte 1/2)                                    | 59 min |      83 min       |
-| Dia 61 | 27/01/2027 | NÍVEL 2 • DAST                  | DAST em aplicações com autenticação (Parte 2/2); DAST para APIs; Gestão de resultados (Parte 1/2)       | 59 min |      83 min       |
-| Dia 62 | 28/01/2027 | NÍVEL 2 • DAST                  | Gestão de resultados e achados (Parte 2/2); Automação de DAST em CI/CD                                    | 57 min |      80 min       |
-| Dia 63 | 29/01/2027 | NÍVEL 2 • Segurança em CI/CD    | Introdução à segurança em CI/CD; Protegendo o ambiente de CI/CD (Parte 1/2)                              | 64 min |      90 min       |
+| Dia    | Data       | Fase / Módulo                | Aula                                                                                              | Vídeo  | Tempo Real (+40%) |
+| :----- | :--------- | :--------------------------- | :------------------------------------------------------------------------------------------------ | :----: | :---------------: |
+| Dia 57 | 23/01/2027 | NÍVEL 2 • SAST               | Customização de regras e políticas (Parte 2/2); SAST integrado ao pipeline                        | 46 min |      64 min       |
+| Dia 58 | 24/01/2027 | NÍVEL 2 • SCA                | Fundamentos da composição de software; Ferramentas de SCA; Gerenciamento de licenças e riscos     | 56 min |      78 min       |
+| Dia 59 | 25/01/2027 | NÍVEL 2 • SCA                | Estratégias de remediação e gerenciamento; Automação e SBOM                                       | 43 min |      60 min       |
+| Dia 60 | 26/01/2027 | NÍVEL 2 • DAST               | Fundamentos do DAST; DAST em aplicações com autenticação (Parte 1/2)                              | 59 min |      83 min       |
+| Dia 61 | 27/01/2027 | NÍVEL 2 • DAST               | DAST em aplicações com autenticação (Parte 2/2); DAST para APIs; Gestão de resultados (Parte 1/2) | 59 min |      83 min       |
+| Dia 62 | 28/01/2027 | NÍVEL 2 • DAST               | Gestão de resultados e achados (Parte 2/2); Automação de DAST em CI/CD                            | 57 min |      80 min       |
+| Dia 63 | 29/01/2027 | NÍVEL 2 • Segurança em CI/CD | Introdução à segurança em CI/CD; Protegendo o ambiente de CI/CD (Parte 1/2)                       | 64 min |      90 min       |
 
 ### Semana 10 (30/01/2027 a 05/02/2027)
 
-| Dia    | Data       | Fase / Módulo                   | Aula                                                                                                  | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :------------------------------ | :---------------------------------------------------------------------------------------------------- | :----: | :---------------: |
-| Dia 64 | 30/01/2027 | NÍVEL 2 • Segurança em CI/CD    | Protegendo o ambiente de CI/CD (Parte 2/2); Gestão de segredos em CI/CD (Parte 1/2)                  | 64 min |      90 min       |
-| Dia 65 | 31/01/2027 | NÍVEL 2 • Segurança em CI/CD    | Gestão de segredos em CI/CD (Parte 2/2); SAST e SCA em pipelines; DAST e testes em pipelines (Parte 1/2) | 64 min |      90 min       |
-| Dia 66 | 01/02/2027 | NÍVEL 2 • Segurança em CI/CD    | DAST e testes de segurança em pipelines (Parte 2/2); Security Gates e gestão de resultados             | 64 min |      90 min       |
-| Dia 67 | 02/02/2027 | NÍVEL 2 • Segurança Mobile      | Introdução à segurança Mobile; OWASP Mobile Top 10 (Parte 1/2)                                        | 59 min |      83 min       |
-| Dia 68 | 03/02/2027 | NÍVEL 2 • Segurança Mobile      | OWASP Mobile Top 10 (Parte 2/2); MASA - Análise estática de segurança Mobile (Parte 1/2)              | 59 min |      83 min       |
-| Dia 69 | 04/02/2027 | NÍVEL 2 • Segurança Mobile      | MASA - Análise estática de segurança Mobile (Parte 2/2)                                                | 64 min |      90 min       |
-| Dia 70 | 05/02/2027 | NÍVEL 2 • Segurança Mobile      | MADA - Análise dinâmica de segurança mobile (Parte 1/2)                                                | 59 min |      83 min       |
+| Dia    | Data       | Fase / Módulo                | Aula                                                                                                     | Vídeo  | Tempo Real (+40%) |
+| :----- | :--------- | :--------------------------- | :------------------------------------------------------------------------------------------------------- | :----: | :---------------: |
+| Dia 64 | 30/01/2027 | NÍVEL 2 • Segurança em CI/CD | Protegendo o ambiente de CI/CD (Parte 2/2); Gestão de segredos em CI/CD (Parte 1/2)                      | 64 min |      90 min       |
+| Dia 65 | 31/01/2027 | NÍVEL 2 • Segurança em CI/CD | Gestão de segredos em CI/CD (Parte 2/2); SAST e SCA em pipelines; DAST e testes em pipelines (Parte 1/2) | 64 min |      90 min       |
+| Dia 66 | 01/02/2027 | NÍVEL 2 • Segurança em CI/CD | DAST e testes de segurança em pipelines (Parte 2/2); Security Gates e gestão de resultados               | 64 min |      90 min       |
+| Dia 67 | 02/02/2027 | NÍVEL 2 • Segurança Mobile   | Introdução à segurança Mobile; OWASP Mobile Top 10 (Parte 1/2)                                           | 59 min |      83 min       |
+| Dia 68 | 03/02/2027 | NÍVEL 2 • Segurança Mobile   | OWASP Mobile Top 10 (Parte 2/2); MASA - Análise estática de segurança Mobile (Parte 1/2)                 | 59 min |      83 min       |
+| Dia 69 | 04/02/2027 | NÍVEL 2 • Segurança Mobile   | MASA - Análise estática de segurança Mobile (Parte 2/2)                                                  | 64 min |      90 min       |
+| Dia 70 | 05/02/2027 | NÍVEL 2 • Segurança Mobile   | MADA - Análise dinâmica de segurança mobile (Parte 1/2)                                                  | 59 min |      83 min       |
 
 ### Semana 11 (06/02/2027 a 12/02/2027)
 
-| Dia    | Data       | Fase / Módulo                   | Aula                                                                                                     | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :------------------------------ | :------------------------------------------------------------------------------------------------------- | :----: | :---------------: |
-| Dia 71 | 06/02/2027 | NÍVEL 2 • Segurança Mobile      | MADA - Análise dinâmica de segurança mobile (Parte 2/2); Proteção de dados e comunicação segura (Parte 1/2) | 59 min |      83 min       |
-| Dia 72 | 07/02/2027 | NÍVEL 2 • Segurança Mobile      | Proteção de dados e comunicação segura (Parte 2/2); Hardening, prevenção de tampering e RASP (Parte 1/2) | 59 min |      83 min       |
-| Dia 73 | 08/02/2027 | NÍVEL 2 • Segurança Mobile      | Hardening, prevenção de tampering e RASP (Parte 2/2)                                                    | 41 min |      57 min       |
-| Dia 74 | 09/02/2027 | NÍVEL 3 • Logging e Observabilidade | Fundamentos de logging para AppSec; Monitoramento de segurança de aplicações (Parte 1/2)             | 58 min |      81 min       |
-| Dia 75 | 10/02/2027 | NÍVEL 3 • Logging e Observabilidade | Monitoramento de segurança de aplicações (Parte 2/2); Métricas e KPIs em AppSec                      | 54 min |      76 min       |
-| Dia 76 | 11/02/2027 | NÍVEL 3 • Logging e Observabilidade | Dashboards e relatórios de AppSec; Comunicação estratégica em AppSec                                | 60 min |      84 min       |
-| Dia 77 | 12/02/2027 | NÍVEL 3 • Logging e Observabilidade | Playbooks de respostas a incidentes em AppSec                                                       | 36 min |      50 min       |
+| Dia    | Data       | Fase / Módulo                       | Aula                                                                                                        | Vídeo  | Tempo Real (+40%) |
+| :----- | :--------- | :---------------------------------- | :---------------------------------------------------------------------------------------------------------- | :----: | :---------------: |
+| Dia 71 | 06/02/2027 | NÍVEL 2 • Segurança Mobile          | MADA - Análise dinâmica de segurança mobile (Parte 2/2); Proteção de dados e comunicação segura (Parte 1/2) | 59 min |      83 min       |
+| Dia 72 | 07/02/2027 | NÍVEL 2 • Segurança Mobile          | Proteção de dados e comunicação segura (Parte 2/2); Hardening, prevenção de tampering e RASP (Parte 1/2)    | 59 min |      83 min       |
+| Dia 73 | 08/02/2027 | NÍVEL 2 • Segurança Mobile          | Hardening, prevenção de tampering e RASP (Parte 2/2)                                                        | 41 min |      57 min       |
+| Dia 74 | 09/02/2027 | NÍVEL 3 • Logging e Observabilidade | Fundamentos de logging para AppSec; Monitoramento de segurança de aplicações (Parte 1/2)                    | 58 min |      81 min       |
+| Dia 75 | 10/02/2027 | NÍVEL 3 • Logging e Observabilidade | Monitoramento de segurança de aplicações (Parte 2/2); Métricas e KPIs em AppSec                             | 54 min |      76 min       |
+| Dia 76 | 11/02/2027 | NÍVEL 3 • Logging e Observabilidade | Dashboards e relatórios de AppSec; Comunicação estratégica em AppSec                                        | 60 min |      84 min       |
+| Dia 77 | 12/02/2027 | NÍVEL 3 • Logging e Observabilidade | Playbooks de respostas a incidentes em AppSec                                                               | 36 min |      50 min       |
 
 ### Semana 12 (13/02/2027 a 19/02/2027)
 
-| Dia    | Data       | Fase / Módulo                   | Aula                                                                                                     | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :------------------------------ | :------------------------------------------------------------------------------------------------------- | :----: | :---------------: |
-| Dia 78 | 13/02/2027 | NÍVEL 3 • Requisitos de Segurança | Fundamentos dos requisitos de segurança; Integração dos requisitos ao SDLC; Requisitos regulatórios    | 49 min |      69 min       |
-| Dia 79 | 14/02/2027 | NÍVEL 3 • Requisitos de Segurança | Definição de requisitos técnicos; Secure Defaults; Documentação, comunicação e manutenção             | 48 min |      67 min       |
-| Dia 80 | 15/02/2027 | NÍVEL 3 • OWASP ASVS            | Introdução ao OWASP ASVS; Níveis de Verificação do ASVS (Parte 1/2)                                    | 64 min |      90 min       |
-| Dia 81 | 16/02/2027 | NÍVEL 3 • OWASP ASVS            | Níveis de Verificação do ASVS (Parte 2/2); Estrutura, organização e uso do ASVS; Controles iniciais (Parte 1/2) | 64 min |      90 min       |
-| Dia 82 | 17/02/2027 | NÍVEL 3 • OWASP ASVS            | Fundamentos e controles iniciais do ASVS (Parte 2/2); Controles de identidade, criptografia e comunicação segura; Governança e monitoramento (Parte 1/2) | 64 min |      90 min |
-| Dia 83 | 18/02/2027 | NÍVEL 3 • OWASP ASVS            | Governança e monitoramento (Parte 2/2); Aplicações práticas do ASVS                                     | 66 min |      92 min       |
-| Dia 84 | 19/02/2027 | NÍVEL 3 • Gestão de Vulnerabilidades | Fundamentos da gestão de vulnerabilidades; Classificação e priorização (Parte 1/2)                  | 65 min |      91 min       |
+| Dia    | Data       | Fase / Módulo                        | Aula                                                                                                                                                     | Vídeo  | Tempo Real (+40%) |
+| :----- | :--------- | :----------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------- | :----: | :---------------: |
+| Dia 78 | 13/02/2027 | NÍVEL 3 • Requisitos de Segurança    | Fundamentos dos requisitos de segurança; Integração dos requisitos ao SDLC; Requisitos regulatórios                                                      | 49 min |      69 min       |
+| Dia 79 | 14/02/2027 | NÍVEL 3 • Requisitos de Segurança    | Definição de requisitos técnicos; Secure Defaults; Documentação, comunicação e manutenção                                                                | 48 min |      67 min       |
+| Dia 80 | 15/02/2027 | NÍVEL 3 • OWASP ASVS                 | Introdução ao OWASP ASVS; Níveis de Verificação do ASVS (Parte 1/2)                                                                                      | 64 min |      90 min       |
+| Dia 81 | 16/02/2027 | NÍVEL 3 • OWASP ASVS                 | Níveis de Verificação do ASVS (Parte 2/2); Estrutura, organização e uso do ASVS; Controles iniciais (Parte 1/2)                                          | 64 min |      90 min       |
+| Dia 82 | 17/02/2027 | NÍVEL 3 • OWASP ASVS                 | Fundamentos e controles iniciais do ASVS (Parte 2/2); Controles de identidade, criptografia e comunicação segura; Governança e monitoramento (Parte 1/2) | 64 min |      90 min       |
+| Dia 83 | 18/02/2027 | NÍVEL 3 • OWASP ASVS                 | Governança e monitoramento (Parte 2/2); Aplicações práticas do ASVS                                                                                      | 66 min |      92 min       |
+| Dia 84 | 19/02/2027 | NÍVEL 3 • Gestão de Vulnerabilidades | Fundamentos da gestão de vulnerabilidades; Classificação e priorização (Parte 1/2)                                                                       | 65 min |      91 min       |
 
 ### Semana 13 (20/02/2027 a 26/02/2027)
 
-| Dia    | Data       | Fase / Módulo                      | Aula                                                                                              | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :--------------------------------- | :------------------------------------------------------------------------------------------------ | :----: | :---------------: |
-| Dia 85 | 20/02/2027 | NÍVEL 3 • Gestão de Vulnerabilidades | Classificação e priorização (Parte 2/2); SLAs e governança; Frameworks de gestão (Parte 1/2) | 65 min |      91 min       |
+| Dia    | Data       | Fase / Módulo                        | Aula                                                                                           | Vídeo  | Tempo Real (+40%) |
+| :----- | :--------- | :----------------------------------- | :--------------------------------------------------------------------------------------------- | :----: | :---------------: |
+| Dia 85 | 20/02/2027 | NÍVEL 3 • Gestão de Vulnerabilidades | Classificação e priorização (Parte 2/2); SLAs e governança; Frameworks de gestão (Parte 1/2)   | 65 min |      91 min       |
 | Dia 86 | 21/02/2027 | NÍVEL 3 • Gestão de Vulnerabilidades | Frameworks de gestão de vulnerabilidades (Parte 2/2); Bug Bounty e VDP; Métricas e comunicação | 65 min |      91 min       |
-| Dia 87 | 22/02/2027 | NÍVEL 3 • Programas de AppSec    | Fundamentos e objetivos de programas de AppSec; Estratégia, risco e alinhamento ao negócio       | 50 min |      70 min       |
-| Dia 88 | 23/02/2027 | NÍVEL 3 • Programas de AppSec    | Modelos de maturidade em AppSec; Políticas, padrões e diretrizes de AppSec                        | 45 min |      63 min       |
-| Dia 89 | 24/02/2027 | NÍVEL 3 • Programas de AppSec    | Security Champions; Integração de AppSec e construção de cultura; Métricas e melhoria contínua   | 58 min |      81 min       |
-| Dia 90 | 25/02/2027 | NÍVEL 3 • OWASP SAMM             | Fundamentos do OWASP SAMM; Preparação para adoção do SAMM (Parte 1/2)                              | 67 min |      94 min       |
-| Dia 91 | 26/02/2027 | NÍVEL 3 • OWASP SAMM             | Preparação para adoção do SAMM (Parte 2/2); Função de negócios: Governança (Parte 1/2)             | 67 min |      94 min       |
+| Dia 87 | 22/02/2027 | NÍVEL 3 • Programas de AppSec        | Fundamentos e objetivos de programas de AppSec; Estratégia, risco e alinhamento ao negócio     | 50 min |      70 min       |
+| Dia 88 | 23/02/2027 | NÍVEL 3 • Programas de AppSec        | Modelos de maturidade em AppSec; Políticas, padrões e diretrizes de AppSec                     | 45 min |      63 min       |
+| Dia 89 | 24/02/2027 | NÍVEL 3 • Programas de AppSec        | Security Champions; Integração de AppSec e construção de cultura; Métricas e melhoria contínua | 58 min |      81 min       |
+| Dia 90 | 25/02/2027 | NÍVEL 3 • OWASP SAMM                 | Fundamentos do OWASP SAMM; Preparação para adoção do SAMM (Parte 1/2)                          | 67 min |      94 min       |
+| Dia 91 | 26/02/2027 | NÍVEL 3 • OWASP SAMM                 | Preparação para adoção do SAMM (Parte 2/2); Função de negócios: Governança (Parte 1/2)         | 67 min |      94 min       |
 
 ### Semana 14 (27/02/2027 a 05/03/2027)
 
-| Dia    | Data       | Fase / Módulo       | Aula                                                                                      | Vídeo  | Tempo Real (+40%) |
-| :----- | :--------- | :------------------ | :---------------------------------------------------------------------------------------- | :----: | :---------------: |
-| Dia 92 | 27/02/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Governança (Parte 2/2); Função de negócios: Design (Parte 1/2)         | 67 min |      94 min       |
-| Dia 93 | 28/02/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Design (Parte 2/2); Função de negócios: Implementação (Parte 1/2)      | 67 min |      94 min       |
-| Dia 94 | 01/03/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Implementação (Parte 2/2)                                              | 67 min |      94 min       |
-| Dia 95 | 02/03/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Verificação (Parte 1/2)                                                | 67 min |      94 min       |
-| Dia 96 | 03/03/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Verificação (Parte 2/2); Função de negócios: Operações (Parte 1/2)     | 67 min |      94 min       |
+| Dia    | Data       | Fase / Módulo        | Aula                                                                                          | Vídeo  | Tempo Real (+40%) |
+| :----- | :--------- | :------------------- | :-------------------------------------------------------------------------------------------- | :----: | :---------------: |
+| Dia 92 | 27/02/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Governança (Parte 2/2); Função de negócios: Design (Parte 1/2)            | 67 min |      94 min       |
+| Dia 93 | 28/02/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Design (Parte 2/2); Função de negócios: Implementação (Parte 1/2)         | 67 min |      94 min       |
+| Dia 94 | 01/03/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Implementação (Parte 2/2)                                                 | 67 min |      94 min       |
+| Dia 95 | 02/03/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Verificação (Parte 1/2)                                                   | 67 min |      94 min       |
+| Dia 96 | 03/03/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Verificação (Parte 2/2); Função de negócios: Operações (Parte 1/2)        | 67 min |      94 min       |
 | Dia 97 | 04/03/2027 | NÍVEL 3 • OWASP SAMM | Função de negócios: Operações (Parte 2/2); Construindo o Roadmap de evolução SAMM (Parte 1/2) | 67 min |      94 min       |
-| Dia 98 | 05/03/2027 | NÍVEL 3 • OWASP SAMM | Construindo o Roadmap de evolução SAMM (Parte 2/2)                                        | 67 min |      94 min       |
+| Dia 98 | 05/03/2027 | NÍVEL 3 • OWASP SAMM | Construindo o Roadmap de evolução SAMM (Parte 2/2)                                            | 67 min |      94 min       |
 
 ## Checklist de Progresso
 
@@ -244,7 +246,7 @@ Marque cada aula concluída trocando `[ ]` por `[x]`. O percentual de progresso 
 
 **Anatomia de um ataque** — 81 min
 
-- [ ] Concluída
+- [x] Concluída
 
 **Identidade e design seguro** — 108 min
 
